@@ -1,0 +1,7 @@
+target/
+output/*
+!output/.gitkeep
+.compressx-*.tmp
+*.class
+
+.fake
