@@ -394,13 +394,14 @@ C:\Users\hp\OneDrive\Desktop\CODING\Projects\CompressX>
 
 #### Windows File Explorer screenshot
 
-![Windows File Explorer showing company_dim.cpx at 15.8 MB and the restored company_dim.csv at 21.2 MB](docs/images/windows-compression-example.png)
+![Windows File Explorer showing company_dim.cpx at 15.8 MB and the restored company_dim.csv at 21.2 MB](Image/run.png)
+![Compression Results](Image/result.png)
 
 *Actual screenshot supplied by the project author. Windows displays the compressed CPX file as 15.8 MB and the restored CSV as 21.2 MB. The screenshot also shows a PDF test with a much smaller size reduction; PDFs often contain already-compressed data.*
 
 #### Actual compression results — visualization
 
-![CompressX CSV compression benchmark: 21.25 MiB to 15.82 MiB, 25.56 percent space saved, 5.43 MiB saved, ratio 1.34 to 1 and 3.35 seconds compression time](docs/images/compression-results.png)
+![Compression Results](Image/vis.png)
 
 | Metric | Actual result |
 | --- | ---: |
